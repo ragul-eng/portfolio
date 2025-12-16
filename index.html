@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ragul P | Data Analyst Portfolio</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --dark: #0f172a;
+      --light: #f8fafc;
+      --gray: #64748b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), #1e40af);
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    .profile-img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+      margin-bottom: 1rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: var(--primary);
+    }
+
+    .skills, .education {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .project-card a {
+      display: inline-block;
+      margin-top: 0.5rem;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #020617;
+      color: #cbd5f5;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <!-- Replace with your uploaded photo -->
+    <img src="ragul p.jpg" alt="Ragul P" class="profile-img" />
+    <h1>Ragul P</h1>
+    <p>Data Analyst | Python | SQL | Power BI | Tableau</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Analytical and detail-oriented Data Analyst with hands-on experience in collecting,
+      cleaning, and interpreting large datasets to drive business insights. Proficient in
+      SQL, Python, Excel, Tableau, and Power BI with a strong foundation in statistics and
+      data modeling. Skilled at transforming raw data into actionable strategies that
+      enhance decision-making and operational efficiency.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+
+      <div class="card project-card">
+        <h3>Google Play Store Data Analytics</h3>
+        <p>
+          Performed end-to-end exploratory data analysis on Google Play Store datasets to
+          understand application performance and user behavior. Extensive data cleaning and
+          visualization using Pandas, NumPy, Matplotlib, and Seaborn.
+        </p>
+        <a href="https://github.com/ragul-eng/data-anlytics-projects-" target="_blank">GitHub Repository</a>
+      </div>
+
+      <div class="card project-card">
+        <h3>Sales Store BI Dashboard</h3>
+        <p>
+          Designed and developed an interactive Business Intelligence dashboard using Power BI
+          to analyze sales performance across regions, product categories, and time periods.
+        </p>
+        <a href="https://github.com/ragul-eng/data-analysis-using-BI" target="_blank">GitHub Repository</a>
+      </div>
+
+      <div class="card project-card">
+        <h3>Netflix Data Visualization</h3>
+        <p>
+          Analyzed Netflix dataset to explore content distribution, genre popularity, and regional availability.
+          Developed clear visualizations to present insights in an easy-to-understand manner.
+        </p>
+        <a href="https://github.com/ragul-eng/netflix-visualization-" target="_blank">GitHub Repository</a>
+      </div>
+
+      <div class="card project-card">
+        <h3>Data Cleaning & Preprocessing</h3>
+        <p>
+          Implemented systematic data cleaning workflows on raw datasets to ensure
+          high-quality inputs for analysis. Tasks included handling missing values,
+          removing duplicates, and validating data consistency.
+        </p>
+        <a href="https://github.com/ragul-eng/task-1-cleaning-data" target="_blank">GitHub Repository</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card"><h3>Programming Languages</h3><p>Python, HTML, CSS, JavaScript, SQL</p></div>
+      <div class="card"><h3>Tools</h3><p>Excel, MS SQL, Power BI, Tableau</p></div>
+      <div class="card"><h3>Analytics</h3><p>Pandas, NumPy, Matplotlib, Seaborn</p></div>
+      <div class="card"><h3>Core Strengths</h3><p>Data Cleaning, Visualization, Dashboarding, Statistical Analysis</p></div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education">
+      <div class="card">
+        <h3>B.Tech – Artificial Intelligence & Data Science</h3>
+        <p>Dhanalakshmi Srinivasan College of Engineering, Coimbatore<br />2022 – 2026<br />CGPA: 8.06 / 10</p>
+      </div>
+      <div class="card">
+        <h3>Higher Secondary Certificate (HSC)</h3>
+        <p>Govt Model Higher Secondary School, Mulanur<br />2021 – 2022<br />75.5%</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📍 Dharapuram</p>
+    <p>✉️ ragulpushparaj17@gmail.com</p>
+    <p>📱 +91 63793 22002</p>
+    <p>
+      <a href="https://www.linkedin.com/in/ragul-p17" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/ragul-eng" target="_blank">GitHub</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Ragul P | Data Analyst Portfolio</p>
+  </footer>
+
+</body>
+</html>
